@@ -8,7 +8,7 @@ Most of what I build lives in private repositories, so the cases below tell more
 
 ### Selected work
 
-- **[DeLiky](https://zhulov.dev/work/deliky?utm_source=github&utm_medium=profile)** · Co-founder<br>A medicine marketplace for Ukraine in three apps: storefront, pharmacy cabinet and back office, with stock and prices pushed from the pharmacies' 1C. I built most of the storefront, the back office's finance reports, about half of the backend and the AI translation of 10,000+ official instructions.<br>*99 pharmacies in 44 towns · 85,000+ pages in two languages · PageSpeed on mobile: Performance 100*
+- **[DeLiky](https://zhulov.dev/work/deliky?utm_source=github&utm_medium=profile)** · Co-founder<br>A medicine marketplace for Ukraine that I co-founded and build end to end: brand, product design, frontend, backend and CI. Three apps (storefront, pharmacy cabinet, back office), live stock and prices from the pharmacies' 1C, and AI translation of 10,000+ official instructions.<br>*99 pharmacies in 44 towns · 85,000+ pages in two languages · PageSpeed on mobile: Performance 100*
 - **[Whitestone](https://zhulov.dev/work/whitestone?utm_source=github&utm_medium=profile)** · Founder & CTO<br>A trading venture's site, and software that keeps AI inside hard limits.<br>*3 kill switches, two trip on their own*
 - **[ThreadPilot](https://zhulov.dev/work/threadpilot?utm_source=github&utm_medium=profile)** · Founder<br>Scheduled AI replies on Threads, paced like a careful person.<br>*16 of 17 extension programs run end to end*
 - **[claude-workflows](https://zhulov.dev/work/claude-workflows?utm_source=github&utm_medium=profile)** · Author<br>An AI product team that turns a brief into one reviewed PR.<br>*11 agent roles, the merge stays mine*
