@@ -6,13 +6,13 @@ I think like an owner and build like an engineer, putting AI to work where it sa
 
 Most of what I build lives in private repositories, so the cases below tell more than the public repo list does.
 
-| Project | What it is | In numbers |
-|---|---|---|
-| [DeLiky](https://zhulov.dev/work/deliky?utm_source=github&utm_medium=profile) · Co-founder | A medicine catalogue of more than 100,000 pages, with live stock from 69 branches of a regional pharmacy chain. | PageSpeed on mobile: Performance 100 |
-| [Whitestone](https://zhulov.dev/work/whitestone?utm_source=github&utm_medium=profile) · Founder & CTO | A trading venture's site, and software that keeps AI inside hard limits. | 3 kill switches, two trip on their own |
-| [ThreadPilot](https://zhulov.dev/work/threadpilot?utm_source=github&utm_medium=profile) · Founder | Scheduled AI replies on Threads, paced like a careful person. | 16 of 17 extension programs run end to end |
-| [claude-workflows](https://zhulov.dev/work/claude-workflows?utm_source=github&utm_medium=profile) · Author | An AI product team that turns a brief into one reviewed PR. | 11 agent roles, the merge stays mine |
-| [Cave Croisette](https://zhulov.dev/work/cave-croisette?utm_source=github&utm_medium=profile) · Designer & developer | A trilingual website for a Franco-Ukrainian restaurant in Cannes. | 5 design directions, 3 languages |
+### Selected work
+
+- **[DeLiky](https://zhulov.dev/work/deliky?utm_source=github&utm_medium=profile)** · Co-founder<br>A medicine catalogue of more than 100,000 pages, with live stock from 69 branches of a regional pharmacy chain.<br>*PageSpeed on mobile: Performance 100*
+- **[Whitestone](https://zhulov.dev/work/whitestone?utm_source=github&utm_medium=profile)** · Founder & CTO<br>A trading venture's site, and software that keeps AI inside hard limits.<br>*3 kill switches, two trip on their own*
+- **[ThreadPilot](https://zhulov.dev/work/threadpilot?utm_source=github&utm_medium=profile)** · Founder<br>Scheduled AI replies on Threads, paced like a careful person.<br>*16 of 17 extension programs run end to end*
+- **[claude-workflows](https://zhulov.dev/work/claude-workflows?utm_source=github&utm_medium=profile)** · Author<br>An AI product team that turns a brief into one reviewed PR.<br>*11 agent roles, the merge stays mine*
+- **[Cave Croisette](https://zhulov.dev/work/cave-croisette?utm_source=github&utm_medium=profile)** · Designer & developer<br>A trilingual website for a Franco-Ukrainian restaurant in Cannes.<br>*5 design directions, 3 languages*
 
 ### What I can do for you
 
